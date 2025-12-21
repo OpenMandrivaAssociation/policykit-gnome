@@ -30,6 +30,11 @@ Patch3: PolicyKit-gnome-0.9.2-dont-spawn-when-running-under-gdm.patch
 # (fc) 0.9.2-4mdv fix clickable button (Fedora)
 Patch4: PolicyKit-gnome-0.9.2-fix-clickable-buttons.patch
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires: dbus-devel  >= %{dbus_version}
 BuildRequires: dbus-glib-devel >= %{dbus_glib_version}
 BuildRequires: dbus-glib >= %{dbus_glib_version}
